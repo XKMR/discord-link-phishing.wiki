@@ -1,0 +1,1 @@
+<a href="https://github.com/XKMR/discord-link-phishing/blob/main/README.md">HOW TO USE (not fully explained)? (CLICK HERE)</a>
